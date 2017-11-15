@@ -1,0 +1,2 @@
+The goal of AquaTemp was to develop a piece of hardware that could control a peltier (Thermoeletric device) and could be extended, communicating with other boards, so it could reach a higher termoeletric power. 
+The board is named "AquaSlave", aqua because initially it was designed as a chiller for aqua and slave because it works as a slave device the master could be another board called "AquaTemp" or any device that talks I2C(TWI) like a raspberry pi. 
